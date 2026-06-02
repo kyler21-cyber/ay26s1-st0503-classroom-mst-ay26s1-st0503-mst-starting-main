@@ -1,0 +1,28 @@
+{
+	"name": "student-assignment-template",
+	"version": "1.0.0",
+	"description": "Base template for ST0503 BED using Express.js, libsql, and Drizzle ORM",
+	"type": "module",
+	"main": "index.js",
+	"scripts": {
+		"dev": "nodemon --config _extras/nodemon.json index.js",
+		"db": "node src/db/seed.js",
+		"test": "vitest run --dir _extras/tests --globals --fileParallelism=false --silent"
+	},
+	"dependencies": {
+		"@libsql/client": "^0.15.0",
+		"drizzle-orm": "^0.38.0",
+		"express": "^4.21.0",
+		"express-validator": "^7.2.0"
+	},
+	"devDependencies": {
+		"drizzle-kit": "^0.30.0",
+		"fast-check": "^3.23.0",
+		"nodemon": "^3.1.0",
+		"supertest": "^7.0.0",
+		"vitest": "^2.1.8"
+	},
+	"keywords": [],
+	"author": "larrythng96",
+	"license": "ISC"
+}
